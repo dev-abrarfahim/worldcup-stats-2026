@@ -1,0 +1,12 @@
+# Vercel deployment - exclude large unnecessary files
+*.csv
+football.*.json
+worldcup2026.*.json
+import-*.js
+load-test.js
+test-*.js
+Procfile
+.git
+.gitignore
+node_modules/.cache
+.env.example
